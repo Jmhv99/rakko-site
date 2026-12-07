@@ -3,32 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rakko Advisory</title>
-<meta name="description" content="Rakko Advisory: fractional procurement and IT vendor management. Site coming soon.">
+<title>Rakko Advisory: IT Procurement for Growing Companies</title>
+<meta name="description" content="Help with software, cloud, telecom and hardware costs for companies without a procurement team. From a single renewal to fully outsourced procurement.">
 <meta property="og:title" content="Rakko Advisory">
-<meta property="og:description" content="Fractional procurement and IT vendor management.">
+<meta property="og:description" content="IT procurement for growing companies without a procurement team.">
 <meta property="og:url" content="https://rakkoadvisory.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F6F3EC;color:#23282D;font-family:Outfit,system-ui,sans-serif;text-align:center}
-main{padding:32px 20px;max-width:34rem}
-svg{width:150px;height:auto}
-h1{margin:12px 0 0;color:#1E3A47;line-height:1}
-h1 b{display:block;font-weight:600;font-size:3rem;letter-spacing:.18em;margin-right:-.18em}
-h1 span{display:block;font-weight:400;font-size:1rem;letter-spacing:.55em;margin:12px -.55em 0 0}
-p{font-weight:300;font-size:1.15rem;line-height:1.5;margin:28px 0 0;text-wrap:balance}
-a{color:#1E3A47;text-underline-offset:3px}
+:root{--teal:#1E3A47;--glass:#5E9C8A;--shell:#F6F3EC;--ink:#23282D}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--shell);color:var(--ink);font:400 17px/1.55 Outfit,system-ui,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:0 20px}
+a{color:var(--teal);text-underline-offset:3px}
+h1,h2,h3{color:var(--teal);font-weight:600;line-height:1.2;margin:0 0 12px;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3.1rem)}
+h2{font-size:1.65rem}
+h3{font-size:1.15rem}
+p{margin:0 0 12px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:var(--teal);letter-spacing:.16em;font-weight:600;white-space:nowrap}
+.brand svg{width:48px;height:auto}
+.brand span{font-weight:400;border-left:2px solid var(--glass);padding-left:10px}
+nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:.95rem}
+@media(min-width:700px){.grid.two{grid-template-columns:1fr 1fr}}
+nav a{text-decoration:none;padding:8px 0;white-space:nowrap}
+section{padding:48px 0;border-top:1px solid var(--glass)}
+.hero{border-top:0;padding-top:32px}
+.hero p{font-size:1.2rem;font-weight:300;max-width:38rem}
+.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;padding:13px 22px;border-radius:6px;font-weight:600;margin:8px 12px 0 0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:20px}
+.card{background:#fff;border-radius:8px;padding:22px;border-top:4px solid var(--glass)}
+ol{padding-left:1.2em}
+li{margin-bottom:10px}
+footer{background:var(--teal);color:#fff;padding:32px 0}
+footer a{color:#fff}
 </style>
 </head>
 <body>
-<main>
-<svg viewBox="60 90 280 240" aria-hidden="true"><g fill="none" stroke="#1E3A47" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M124 252V196C124 150 156 120 196 120C228 120 252 140 262 168C276 178 300 186 302 204C304 224 282 238 256 240V252"/><path d="M134 140a15 15 0 1 1 24-14"/></g><path d="M96 278H304M132 300H268" stroke="#5E9C8A" stroke-width="7" stroke-linecap="round"/><circle cx="210" cy="172" r="7" fill="#1E3A47"/><ellipse cx="297" cy="200" rx="10" ry="8" fill="#1E3A47"/><circle cx="262" cy="216" r="2.8" fill="#1E3A47"/><circle cx="275" cy="220" r="2.8" fill="#1E3A47"/><circle cx="266" cy="228" r="2.8" fill="#1E3A47"/></svg>
-<h1><b>RAKKO</b> <span>ADVISORY</span></h1>
-<p>Fractional procurement and IT vendor management.<br>Our site is coming soon.</p>
-<p><a href="mailto:hello@rakkoadvisory.com">hello@rakkoadvisory.com</a></p>
+<header>
+<div class="wrap">
+<div class="brand">
+<svg viewBox="60 90 280 240" aria-hidden="true"><g fill="none" stroke="#1E3A47" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M124 252V196C124 150 156 120 196 120C228 120 252 140 262 168C276 178 300 186 302 204C304 224 282 238 256 240V252"/><path d="M134 140a15 15 0 1 1 24-14"/></g><path d="M96 278H304M132 300H268" stroke="#5E9C8A" stroke-width="9" stroke-linecap="round"/><circle cx="210" cy="172" r="8" fill="#1E3A47"/><ellipse cx="297" cy="200" rx="10" ry="8" fill="#1E3A47"/></svg>
+RAKKO <span>ADVISORY</span>
+</div>
+<nav><a href="#problems">Problems</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+</div>
+</header>
+<main class="wrap">
+<section class="hero">
+<h1>Your vendors negotiate every day. Now you have someone who does too.</h1>
+<p>Rakko Advisory is the procurement team for growing companies that don't have one. We take on the renewals, the vendors and the fine print, so your people can get back to building the business.</p>
+<a class="btn" href="https://bookings.cloud.microsoft/book/RakkoAdvisory1@rakkoadvisory.com/">Let's talk about what's coming up</a>
+</section>
+
+<section id="problems">
+<h2>Sound familiar?</h2>
+<div class="grid two">
+<div class="card"><h3>The renewal is due Friday</h3><p>Contracts surface late, and the only option left is to sign.</p><p><strong>How we help:</strong> We map what renews and when, and start early enough that you have choices.</p></div>
+<div class="card"><h3>The price went up again</h3><p>Without a comparison, it is hard to push back.</p><p><strong>How we help:</strong> We benchmark, build your leverage and negotiate price and terms.</p></div>
+<div class="card"><h3>Nobody owns it</h3><p>IT, finance and operations each hold a piece.</p><p><strong>How we help:</strong> We give every vendor one owner and one process, and give you one clear view.</p></div>
+<div class="card"><h3>You're paying for shelfware</h3><p>Licenses and services pile up long after the need has passed.</p><p><strong>How we help:</strong> We match what you pay for against what you use, and clean it up.</p></div>
+</div>
+</section>
+
+<section id="services">
+<h2>As much help as you need</h2>
+<div class="grid">
+<div class="card"><h3>IT Spend Snapshot</h3><p>The place to start. A clear, short read on where your money goes and what to tackle first.</p></div>
+<div class="card"><h3>Renewal Negotiation</h3><p>Backup for the big one. We prepare the strategy and work the deal with you.</p></div>
+<div class="card"><h3>Fractional IT Vendor Management</h3><p>Ongoing care for your software, cloud, telecom and hardware vendors: renewals, contracts and performance.</p></div>
+<div class="card"><h3>Fractional Procurement Lead</h3><p>A head of procurement on a part-time basis, setting priorities and working alongside your leaders.</p></div>
+<div class="card"><h3>Outsourced Procurement</h3><p>Hand us the function. Sourcing, negotiation, contracts, vendor management and reporting, run for you.</p></div>
+<div class="card"><h3>Procurement Function Build</h3><p>Ready to bring it in-house? We design the process, tools and policies, then hand over the keys.</p></div>
+</div>
+</section>
+
+<section id="how">
+<h2>How it works</h2>
+<ol>
+<li><strong>Listen.</strong> What is renewing, what is frustrating and what matters most.</li>
+<li><strong>Look.</strong> We find where the money and the risk are.</li>
+<li><strong>Act.</strong> We do the legwork and the negotiating. You make the decisions.</li>
+<li><strong>Stay ready.</strong> The next renewal is already on the calendar.</li>
+</ol>
+</section>
+
+<section>
+<h2>On your side of the table</h2>
+<p>We take no fees or commissions from vendors, so our advice has one loyalty: yours. If we have a reseller or integrator tie, we tell you.</p>
+<p><em>Rakko</em> is Japanese for sea otter, an animal that uses a stone as a tool to open what it otherwise couldn't. We bring that leverage to you.</p>
+</section>
+
+<section id="contact">
+<h2>What's renewing next?</h2>
+<p>Bring us the one that's on your mind. Thirty minutes, no pitch deck.</p>
+<a class="btn" href="https://bookings.cloud.microsoft/book/RakkoAdvisory1@rakkoadvisory.com/">Book a conversation</a>
+<p style="margin-top:18px"><a href="mailto:hello@rakkoadvisory.com">hello@rakkoadvisory.com</a></p>
+</section>
 </main>
+<footer><div class="wrap">Rakko Advisory · Fractional procurement and IT vendor management · <a href="mailto:hello@rakkoadvisory.com">hello@rakkoadvisory.com</a></div></footer>
 </body>
 </html>
